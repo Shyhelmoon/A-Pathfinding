@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 818870598}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Decorations
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 852010692}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: CameraRig
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77,7 +77,9 @@ GameObject:
   - component: {fileID: 1303395827}
   - component: {fileID: 1303395828}
   - component: {fileID: 1303395829}
-  m_Layer: 0
+  - component: {fileID: 1232475693977619634}
+  - component: {fileID: 5540946973539065694}
+  m_Layer: 11
   m_Name: OilServiceVessel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -194,6 +196,49 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   entity: {fileID: 0}
   eulerRotation: {x: 0, y: 0, z: 0}
+--- !u!143 &1232475693977619634
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8516214366006661342}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 2
+  m_Radius: 0.5
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5540946973539065694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8516214366006661342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c87aef1aa04344f9fd8955137b1bd4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cruiseSpeed: 6
+  turnRateDeg: 720
+  arriveRadius: 0.75
+  debugPathRenderer: {fileID: 0}
+  pathfinder: {fileID: 0}
 --- !u!1001 &1453230626
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -216,6 +261,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Wake
+      objectReference: {fileID: 0}
+    - target: {fileID: 7464076882414629701, guid: d8082e6d06ae6824bb7326e150bc83ad,
+        type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7464182808808786061, guid: d8082e6d06ae6824bb7326e150bc83ad,
+        type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 7466062079080088699, guid: d8082e6d06ae6824bb7326e150bc83ad,
         type: 3}
@@ -361,6 +416,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: SelectionCylinder
       objectReference: {fileID: 0}
+    - target: {fileID: 9183282935489160824, guid: b1b64573597ecf94e812fd9d518ac68f,
+        type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4743175373984126764, guid: b1b64573597ecf94e812fd9d518ac68f, type: 3}
     m_RemovedGameObjects: []
@@ -387,9 +447,41 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8516214366006661343}
     m_Modifications:
+    - target: {fileID: 100000, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100008, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100010, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 100012, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
       propertyPath: m_Name
       value: MV_HOSBrigadoon_v12
+      objectReference: {fileID: 0}
+    - target: {fileID: 100012, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 100014, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
+      propertyPath: m_Layer
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 400012, guid: a41e766aadd3bce41b876f75dd7b3101, type: 3}
       propertyPath: m_RootOrder

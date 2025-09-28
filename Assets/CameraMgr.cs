@@ -23,6 +23,8 @@ public class CameraMgr : MonoBehaviour
     {
         input = new GameInputs();
         input.Enable();
+        // Change RTSView hotkey to V:
+        input.Camera.RTSView.ApplyBindingOverride("<Keyboard>/v");
 
         //handles touchscreen zoom
         var touch0pos = new InputAction(type: InputActionType.Value, binding: "<Touchscreen>/touch0/position");
